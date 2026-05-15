@@ -1,8 +1,0 @@
-{
-    "java.project.sourcePaths": [
-        "src"
-    ],
-    "java.project.referencedLibraries": [
-        "/workspaces/LIXO-JAVA/lib/mysql-connector-j-9.6.0.jar"
-    ]
-}
